@@ -1,0 +1,29 @@
+2026-12-09 21:46:01 - Starting backup for shop_db...
+/home/ubuntu/mysql_backup.sh: line 17: /home/ubuntu/db_backups/shop_db_20261209_214601.sql.gz: Permission denied
+mysqldump: [Warning] Using a password on the command line interface can be insecure.
+mysqldump: Got errno 11 on write
+ERROR: Database backup failed!
+2026-12-09 21:47:01 - Starting backup for shop_db...
+/home/ubuntu/mysql_backup.sh: line 17: /home/ubuntu/db_backups/shop_db_20261209_214701.sql.gz: Permission denied
+mysqldump: [Warning] Using a password on the command line interface can be insecure.
+mysqldump: Got errno 11 on write
+ERROR: Database backup failed!
+2026-12-09 21:48:01 - Starting backup for shop_db...
+/home/ubuntu/mysql_backup.sh: line 17: /home/ubuntu/db_backups/shop_db_20261209_214801.sql.gz: Permission denied
+mysqldump: [Warning] Using a password on the command line interface can be insecure.
+mysqldump: Got errno 11 on write
+ERROR: Database backup failed!
+2026-12-09 21:49:01 - Starting backup for shop_db...
+mysqldump: [Warning] Using a password on the command line interface can be insecure.
+SUCCESS: Backup saved to /home/ubuntu/db_backups/shop_db_20261209_214901.sql.gz
+Cleaning up backups older than  7 days..
+Backup and rotation complete!
+2026-12-09 21:50:01 - Starting backup for shop_db...
+mysqldump: [Warning] Using a password on the command line interface can be insecure.
+SUCCESS: Backup saved to /home/ubuntu/db_backups/shop_db_20261209_215001.sql.gz
+Cleaning up backups older than  7 days..
+Backup and rotation complete!
+2026-12-12 02:00:18 - Starting backup for shop_db...
+mysqldump: [Warning] Using a password on the command line interface can be insecure.
+mysqldump: Got error: 2002: Can't connect to local MySQL server through socket '/var/run/mysqld/mysqld.sock' (2) when trying to connect
+ERROR: Database backup failed!

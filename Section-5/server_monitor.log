@@ -1,0 +1,18 @@
+2026-12-11 17:45:08 - [ALERT] thinknyx-bash-server | Disk usage high: 17% (Threshold: 5%). 
+2026-12-11 17:47:20 - [OK] thinknyx-bash-server | Disk: 17% | CPU: 1%
+2026-12-11 17:48:30 - [ALERT] thinknyx-bash-server | Disk usage high: 17% (Threshold: 5%). 
+2026-12-12 12:06:17 - [OK] thinknyx-bash-server | Disk: 17% | CPU: 1%
+2026-12-12 12:08:15 - [ALERT] thinknyx-bash-server | Disk usage high: 17% (Threshold: 5%). 
+2026-12-12 12:08:15 - [ERROR] Failed to send Slack alert (HTTP Status: ).
+2026-12-12 12:16:10 - [ALERT] thinknyx-bash-server | Disk usage high: 17% (Threshold: 5%). 
+2026-12-12 12:16:11 - [ERROR] Failed to send Slack alert (HTTP Status: ).
+2026-12-12 12:23:41 - [ALERT] thinknyx-bash-server | Disk usage high: 17% (Threshold: 5%). 
+2026-12-12 12:23:41 - [INFO] Slack alert delivered successfully.
+2026-12-12 12:27:04 - [ALERT] thinknyx-bash-server | Disk usage high: 17% (Threshold: 5%). 
+2026-12-12 12:27:04 - [INFO] Slack alert delivered successfully.
+2026-12-12 12:27:59 - [ALERT] thinknyx-bash-server | Disk usage high: 17% (Threshold: 5%). 
+2026-12-12 12:27:59 - [INFO] Slack alert delivered successfully.
+2026-12-12 12:35:26 - [ALERT] thinknyx-bash-server | Disk usage high: 17% (Threshold: 5%). 
+2026-12-12 12:35:27 - [INFO] Slack alert delivered successfully.
+2026-12-14 06:47:06 - [ALERT] thinknyx-bash-server | Disk usage high: 17% (Threshold: 5%). 
+2026-12-14 06:47:06 - [INFO] Slack alert delivered successfully.
