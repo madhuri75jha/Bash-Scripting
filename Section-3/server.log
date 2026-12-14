@@ -1,0 +1,5 @@
+[INFO] 192.168.1.10 - User login successful
+[ERROR] 10.0.0.5 - Database connection timeout
+[WARNING] 192.168.1.12 - High memory usage detected
+[CRITICAL] 172.16.0.4 - Payment gateway crashed
+[INFO] 10.0.0.8 - Nightly backup completed
